@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118356163344",
+    "project_id": "sakurabank-2af75",
+    "storage_bucket": "sakurabank-2af75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118356163344:android:c4b31de5cdbffdd77f8395",
+        "android_client_info": {
+          "package_name": "com.example.budget_bank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd28EqJiIcNjArAcbJbjVfYJgYVi6IDMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
